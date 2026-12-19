@@ -1,0 +1,27 @@
+<!--
+    This is a blacklist system designed to store
+    user IDs that were blacklisted.
+
+    It may take the following form:
+    <user id="userIdMain" reason="">
+        content text
+    </user>
+
+    The user tag should contain the following
+    attributes:
+    -   id
+        Identifies the name of the user that was
+        blacklisted.
+    -   reason
+        Specifies one of the following values:
+            "racism"
+            "profanity"
+            "illegal_content"
+            "miscellaneous"
+    
+    The text contents for each user can be an HTML
+    representation of the evidence found, with tags
+    supported, including `img`, `video`, `audio`,
+    `details`, `cite`, and `summary`. These contents
+    are compatible with HTML viewers.
+-->
